@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Twin Cities Animal Rescue</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="index.html">
+        <span class="mark">
+        <img src="images/rescue-logo_c.png" width="138"
+          alt=""></span>
+        <span>Twin Cities<small>Animal Rescue</small></span>
+      </a>
+      <nav aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Adopt or help</a></li>
+          <li><a href="about.html">Our story</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <h1>Contact our rescue</h1>
+    <div class="columns contact">
+      <section><h2>Service area and office hours</h2>
+        <p>We serve Minneapolis, Saint Paul and nearby suburbs.
+          Office hours are Monday through Friday, 9 AM to 5 PM Central.
+          Please arrange a visit before traveling to a foster home.</p>
+      </section>
+      <section><h2>Volunteer, foster or ask about adoption</h2>
+        <p>All fields are required. No previous pet experience is needed.</p>
+        <p><small>Practice form only. Use sample details. Entries are not sent.</small></p>
+        <form method="dialog">
+          <fieldset>
+            <legend>Your contact details</legend>
+            <label for="name">Full name</label>
+            <input id="name" name="name" type="text" autocomplete="name"
+              required maxlength="100">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" required
+              autocomplete="email">
+          </fieldset>
+          <fieldset>
+            <legend>Your interests and availability</legend>
+            <label for="interest">What interests you?</label>
+            <select id="interest" name="interest" required>
+              <option value="">Choose one</option>
+              <option value="volunteer">Volunteering</option>
+              <option value="foster">Fostering</option>
+              <option value="adopt">Adoption information</option>
+            </select>
+            <label for="times">Available days and times</label>
+            <input id="times" name="availability" type="text" required>
+            <label for="pets">Experience with pets (or enter none)</label>
+            <textarea id="pets" name="experience" required
+              rows="3" cols="24" maxlength="400"></textarea>
+            <label for="message">Short message (up to 300 characters)</label>
+            <textarea id="message" name="message" required
+              rows="4" cols="24" maxlength="300"></textarea>
+          </fieldset>
+          <button type="submit">Check my entries</button>
+          <p class="valid" role="status">All six fields are complete. No information was sent.</p>
+        </form>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <p>Twin Cities Animal Rescue &middot; Minneapolis and Saint Paul</p>
+  </footer>
+</body>
+</html>
