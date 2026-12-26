@@ -145,3 +145,27 @@ footer p { max-width: none; margin: 0; }
 }
 .valid { display: none; }
 form:valid .valid { display: block; margin-top: 1rem; font-weight: bold; }
+
+/* Saved pets and feedback on the practice form */
+[hidden] { display: none !important; }
+.notice {
+  background: #def8ec;
+  border-left: 4px solid var(--forest);
+  border-radius: .5rem;
+  padding: .8rem 1rem;
+  margin-bottom: 1rem;
+}
+#shortlist, .pet-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .8rem 1.2rem;
+}
+#shortlist { justify-content: space-between; font-weight: bold; }
+.pets figure, .pets figcaption { display: flex; flex-direction: column; }
+.pets figcaption { flex: 1; }
+.pet-actions { margin-top: auto; }
+.pet-actions button[aria-pressed="true"] { background: var(--mint); color: var(--forest); }
+[aria-invalid="true"] { border: 2px solid #a12426; margin-bottom: .65rem; }
+.error { color: #921d22; font-size: 1rem; font-weight: bold; }
+.error:empty { display: none; }
