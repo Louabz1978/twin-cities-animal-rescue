@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Adopt or help | Twin Cities Animal Rescue</title>
   <link rel="stylesheet" href="style.css">
+  <script src="rescue.js" defer></script>
 </head>
 <body>
   <header>
@@ -34,13 +35,20 @@
         <li>Talk with the foster family about care and daily routines.</li>
         <li>Meet the pet and complete the adoption agreement if you decide to adopt.</li>
       </ol>
+      <div id="shortlist" class="notice" hidden>
+        <span id="saved" role="status"></span>
+        <a href="contact.html?topic=saved" hidden>Ask about saved pets</a>
+      </div>
       <div class="columns pets">
         <figure>
           <img src="images/rescue-pet_c.png" width="220"
             alt="Pip, a golden guinea pig with a white stripe on his nose">
           <figcaption><h3>Meet Pip</h3>
             <p>Pip is a guinea pig who comes out to greet you when he hears the hay bag rustle.</p>
-            <a href="contact.html">Ask about Pip</a></figcaption>
+            <div class="pet-actions">
+              <button type="button" data-pet="Pip" hidden>Save Pip</button>
+              <a href="contact.html?topic=Pip">Ask about Pip</a>
+            </div></figcaption>
         </figure>
         <figure>
           <img src="images/rescue-pet-spotlight_c.png" width="200"
@@ -48,7 +56,10 @@
           <figcaption><h3>Pet spotlight · Maple</h3>
             <p>Maple likes a quiet window seat.
               Ask us about meeting her in her foster home.</p>
-            <a href="contact.html">Ask about Maple</a></figcaption>
+            <div class="pet-actions">
+              <button type="button" data-pet="Maple" hidden>Save Maple</button>
+              <a href="contact.html?topic=Maple">Ask about Maple</a>
+            </div></figcaption>
         </figure>
       </div>
     </section>
@@ -57,13 +68,13 @@
         <h2>Foster a pet</h2>
         <p>You provide a temporary home and keep notes on meals and habits.
           We supply food and arrange vet visits.</p>
-        <a href="contact.html">Offer a foster home</a>
+        <a href="contact.html?topic=foster">Offer a foster home</a>
       </section>
       <section id="volunteer">
         <h2>Volunteer roles</h2>
         <p>Drivers take pets to appointments. Event helpers set up pens
           and introduce visitors to foster families.</p>
-        <a href="contact.html">Share your availability</a>
+        <a href="contact.html?topic=volunteer">Share your availability</a>
       </section>
     </div>
   </main>

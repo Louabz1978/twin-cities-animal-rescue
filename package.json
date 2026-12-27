@@ -1,0 +1,6 @@
+{
+  "name": "twin-cities-animal-rescue",
+  "private": true,
+  "scripts": { "start": "vite --host 0.0.0.0", "dev": "vite --host 0.0.0.0" },
+  "devDependencies": { "vite": "^7.0.0" }
+}

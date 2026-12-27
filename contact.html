@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Contact | Twin Cities Animal Rescue</title>
   <link rel="stylesheet" href="style.css">
+  <script src="rescue.js" defer></script>
 </head>
 <body>
   <header>
@@ -55,13 +56,14 @@
               <option value="foster">Fostering</option>
               <option value="adopt">Adoption information</option>
             </select>
+            <p id="remember" role="status" class="notice" hidden></p>
             <label for="times">Available days and times</label>
             <input id="times" name="availability" type="text" required>
             <label for="pets">Experience with pets (or enter none)</label>
             <textarea id="pets" name="experience" required
               rows="3" cols="24" maxlength="400"></textarea>
-            <label for="message">Short message (up to 300 characters)</label>
-            <textarea id="message" name="message" required
+            <label for="message">Short message (10 to 300 characters)</label>
+            <textarea minlength="10" id="message" name="message" required
               rows="4" cols="24" maxlength="300"></textarea>
           </fieldset>
           <button type="submit">Check my entries</button>
